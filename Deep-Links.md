@@ -10,5 +10,5 @@
 | "Group Conversation Or known 1-1 conversation"	| https://web.avaamo.com#conversations/30f80ff9-6e6b-4bd1-8024-51170df23a81	| 
 | New 1-1 conversation	| https://web.avaamo.com#create_conversation/de4cac3f-001f-4387-8d3c-d52a1af5ac5c	| |
 | Open Profile	| "https://web.avaamo.com#profile/de4cac3f-001f-4387-8d3c-d52a1af5ac5c
-| https://web.avaamo.com#profile?email=madhav@avaamo.com"	| | 
+https://web.avaamo.com#profile?email=madhav@avaamo.com"	| | 
 | Auto send message	| https://web.avaamo.com#messages/new/Hello%20World	| | 
