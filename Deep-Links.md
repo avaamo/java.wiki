@@ -1,22 +1,63 @@
 ## Auto send message
+```
+https://web.avaamo.com#messages/new/<Text>
+```
+#### Example
 https://web.avaamo.com#messages/new/Hello%20World
 
-## Open a Conversation	
-https://web.avaamo.com#conversations/30f80ff9-6e6b-4bd1-8024-51170df23a81	| 
+Note: Make sure to URI encode the text.
 
-## New 1-1 conversation
- https://web.avaamo.com#create_conversation/de4cac3f-001f-4387-8d3c-d52a1af5ac5c	|  
+## Open a conversation	
+```
+https://web.avaamo.com#conversations/<conversation_uuid>
+```
+#### Example
+https://web.avaamo.com#conversations/30f80ff9-6e6b-4bd1-8024-51170df23a81
+
+## New 1-to-1 conversation
+```
+https://web.avaamo.com#create_conversation/<user-uuid>
+```
+#### Example
+https://web.avaamo.com#create_conversation/de4cac3f-001f-4387-8d3c-d52a1af5ac5c
 
 
 ## Less frequently used deep links
 
-## Open File
+Open File sharing screen
+```
 https://web.avaamo.com#share/attachment/file
-Open Image	| https://web.avaamo.com#share/attachment/image
-Open Video	| https://web.avaamo.com#share/attachment/video
-Gallery	| https://web.avaamo.com#share/attachment/gallery
-Contact	| https://web.avaamo.com#share/attachment/contact
-Form	| https://web.avaamo.com#share/attachment/form
-Open Form	| https://web.avaamo.com#forms/011a9e74-d0c8- ae88-9545-2b935ba2c7a7?form_name=Testform&conversation_uuid={self}
+```
+Open Image sharing screen
+```
+https://web.avaamo.com#share/attachment/image
+```
+Open Video sharing screen
+```
+https://web.avaamo.com#share/attachment/video
+```
+Open Gallery
+```
+https://web.avaamo.com#share/attachment/gallery
+```
+Open Contact sharing screen
+```
+https://web.avaamo.com#share/attachment/contact
+```
+
+Open Forms screen
+```
+https://web.avaamo.com#share/attachment/form
+```
+Open a specific Form
+
+```
+https://web.avaamo.com#forms/<form-uuid>?form_name=<form-name>&conversation_uuid={<conversation_uuid>}
+```
+
+Example
+https://web.avaamo.com#forms/011a9e74-d0c8- ae88-9545-2b935ba2c7a7?form_name=Testform&conversation_uuid={self}
+
+conversation_uuid={self} opens the forms in the same conversation where the link is clicked.
 
 
