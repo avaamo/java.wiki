@@ -45,6 +45,11 @@ Open Contact sharing screen
 https://web.avaamo.com#share/attachment/contact
 ```
 
+Open Location sharing screen
+```
+https://web.avaamo.com#share/attachment/location
+```
+
 Open Forms screen
 ```
 https://web.avaamo.com#share/attachment/form
