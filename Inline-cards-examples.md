@@ -43,6 +43,31 @@
 	avaamo.sendCardAttachment(cardAttachment, cuuid);
 ```
 
+### Poll Example
+
+```java
+
+	cardAttachment = new CardAttachment();
+	cardAttachment.setTitle("Card Title");
+	cardAttachment.setDescription("Card Description. This has minimal rich text capabilities as well. For example <b>Bold</b> <i>Italics</i>");
+	cardAttachment.setURL("http://www.avaamo.com");
+	cardAttachment.addInput(new CardAttachment.PollInput("Select one", options).setDefaultValue(options.get(3)));
+	cardAttachment.setShowcaseImage(new File("test_image.jpg"));
+	avaamo.sendCardAttachment(cardAttachment, cuuid);
+```
+
+### Picklist example
+
+```java
+	cardAttachment = new CardAttachment();
+	cardAttachment.setTitle("Card Title");
+	cardAttachment.setDescription("Card Description. This has minimal rich text capabilities as well. For example <b>Bold</b> <i>Italics</i>");
+	cardAttachment.setURL("http://www.avaamo.com");
+	cardAttachment.addInput(new CardAttachment.PicklistInput("Select one", options).setDefaultValue(options.get(2)));
+	cardAttachment.setShowcaseImage(new File("test_image.jpg"));
+	avaamo.sendCardAttachment(cardAttachment, cuuid);
+
+```
 
 ### Date Example
 
@@ -61,4 +86,92 @@
 	cardAttachment.addInput(date2);
 	
 	avaamo.sendCardAttachment(cardAttachment, cuuid);
+```
+
+### Image attachment example
+
+```java
+	cardAttachment = new CardAttachment();
+	cardAttachment.setTitle("Card Title");
+	cardAttachment.setDescription("Card Description. This has minimal rich text capabilities as well. For example <b>Bold</b> <i>Italics</i>");
+	cardAttachment.setURL("http://www.avaamo.com");
+	cardAttachment.addInput(new CardAttachment.FileInput("Send me an image", true));
+	cardAttachment.setShowcaseImage(new File("test_image.jpg"));
+	avaamo.sendCardAttachment(cardAttachment, cuuid);
+```
+
+### Signature attachment example
+
+```java 
+	cardAttachment = new CardAttachment();
+	cardAttachment.setTitle("Card Title");
+	cardAttachment.setDescription("Card Description. This has minimal rich text capabilities as well. For example <b>Bold</b> <i>Italics</i>");
+	cardAttachment.setURL("http://www.avaamo.com");
+	cardAttachment.addInput(new CardAttachment.SignatureInput("Please sign here"));
+	avaamo.sendCardAttachment(cardAttachment, cuuid);
+```
+
+### File attachment example
+
+```java
+	cardAttachment = new CardAttachment();
+	cardAttachment.setTitle("Card Title");
+	cardAttachment.setDescription("Card Description. This has minimal rich text capabilities as well. For example <b>Bold</b> <i>Italics</i>");
+	cardAttachment.setURL("http://www.avaamo.com");
+	cardAttachment.addInput(new CardAttachment.FileInput("Send me a file"));
+	cardAttachment.setShowcaseImage(new File("test_image.jpg"));
+	avaamo.sendCardAttachment(cardAttachment, cuuid);
+```
+
+### Location attachment example
+
+```java
+	cardAttachment = new CardAttachment();
+	cardAttachment.setTitle("Card Title");
+	cardAttachment.setDescription("Card Description. This has minimal rich text capabilities as well. For example <b>Bold</b> <i>Italics</i>");
+	cardAttachment.setURL("http://www.avaamo.com");
+	cardAttachment.addInput(new CardAttachment.LocationInput("Attach your current location"));
+	avaamo.sendCardAttachment(cardAttachment, cuuid);
+```
+
+### Section example
+
+```java
+	cardAttachment = new CardAttachment();
+	cardAttachment.setTitle("Card Title");
+	cardAttachment.setDescription("Card Description. This has minimal rich text capabilities as well. For example <b>Bold</b> <i>Italics</i>");
+	cardAttachment.setURL("http://www.avaamo.com");
+	cardAttachment.addInput(new CardAttachment.SectionInput("Contact Person", "+ add new contact person")
+			.addInput(new CardAttachment.TextInput("Phone number", "", true).setSubType(TextInput.TYPE_NUMBER))
+			.addInput(new CardAttachment.TextInput("Email", "abc@xyz.com").setSubType(TextInput.TYPE_EMAIL))
+			.addInput(new CardAttachment.FileInput("Picture", true))
+			);
+	avaamo.sendCardAttachment(cardAttachment, cuuid);
+
+```
+
+### Rating input example
+
+```java
+	cardAttachment = new CardAttachment();
+	cardAttachment.setTitle("Card Title");
+	cardAttachment.setDescription("Card Description. This has minimal rich text capabilities as well. For example <b>Bold</b> <i>Italics</i>");
+	cardAttachment.setURL("http://www.avaamo.com");
+	cardAttachment.addInput(new CardAttachment.RatingInput("How do you rate this bot?").setDefaultValue("4"));
+	cardAttachment.setShowcaseImage(new File("test_image.jpg"));
+	avaamo.sendCardAttachment(cardAttachment, cuuid);
+
+```
+
+### Approve example
+
+```java
+	cardAttachment = new CardAttachment();
+	cardAttachment.setTitle("Card Title");
+	cardAttachment.setDescription("Card Description. This has minimal rich text capabilities as well. For example <b>Bold</b> <i>Italics</i>");
+	cardAttachment.setURL("http://www.avaamo.com");
+	cardAttachment.addInput(new CardAttachment.ApprovalInput("Do you agree?").setDefaultValue("yes"));
+	cardAttachment.setShowcaseImage(new File("test_image.jpg"));
+	avaamo.sendCardAttachment(cardAttachment, cuuid);
+
 ```
